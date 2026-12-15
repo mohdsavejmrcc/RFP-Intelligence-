@@ -1,0 +1,15 @@
+export const DOCUMENT_CATEGORIES = [
+  'Company Profile',
+  'Technical Capabilities',
+  'Infrastructure',
+  'Security',
+  'Compliance',
+  'Certifications',
+  'Policies',
+  'Previous Projects',
+  'Case Studies',
+  'Financial Documents',
+  'HR Documents',
+  'Product Documentation',
+  'Other',
+] as const;
